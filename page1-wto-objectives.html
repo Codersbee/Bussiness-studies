@@ -1,0 +1,167 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page 1: WTO and its Objectives</title><style>
+:root{--bg:#FFF8EC;--ink:#1F2A44;--soft:#5B6478;--teal:#0F8B8D;--teal2:#E2F4F3;--coral:#E4553F;--coral2:#FDE9E5;--sun:#FFC94A;--sun2:#FFF1C9;--green:#23874C;--green2:#E3F5EA;--card:#fff;--line:#EADFCB}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 ui-rounded,"Trebuchet MS","Segoe UI",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px 16px 60px}
+a{color:var(--teal)}
+.top{background:var(--teal);color:#fff;border-radius:22px;padding:18px 20px 22px;margin-bottom:18px}
+.top .row{display:flex;justify-content:space-between;align-items:center;font-size:14px;margin-bottom:10px}
+.top a{color:#fff;text-decoration:none;background:rgba(255,255,255,.18);padding:6px 12px;border-radius:99px}
+.top .pill{background:var(--sun);color:var(--ink);padding:4px 12px;border-radius:99px;font-weight:700}
+h1{margin:0;font-size:28px;line-height:1.2;text-wrap:balance}
+.top p{margin:6px 0 0;opacity:.92}
+h2{font-size:21px;margin:0 0 10px;line-height:1.25}
+h2 .tag{display:inline-block;background:var(--ink);color:#fff;font-size:13px;padding:3px 10px;border-radius:99px;margin-right:8px;vertical-align:middle;letter-spacing:.03em}
+section{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:18px;margin-bottom:18px}
+.how{background:var(--sun2);border-color:var(--sun)}
+.how ol{margin:0;padding-left:22px}
+.how li{margin:4px 0}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.facts span{background:var(--teal2);border-radius:12px;padding:6px 12px;font-size:15px}
+.mn{background:var(--ink);color:#fff;border-radius:16px;padding:14px 16px;margin:0 0 14px}
+.mn b{display:block;font-size:22px;letter-spacing:.12em;color:var(--sun)}
+.mn small{font-size:14px;opacity:.9}
+.card{border:2px solid var(--line);border-radius:16px;padding:12px 14px;margin:10px 0}
+.card h3{margin:0 0 4px;font-size:18px;display:flex;gap:8px;align-items:baseline}
+.card h3 .n{flex:none;background:var(--coral);color:#fff;border-radius:99px;min-width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-size:15px}
+.card p{margin:4px 0}
+.card ul{margin:4px 0;padding-left:20px}
+.eg{background:var(--teal2);border-left:5px solid var(--teal);border-radius:8px;padding:8px 10px;margin-top:8px;font-size:15.5px}
+.eg b{color:var(--teal)}
+.lead{color:var(--soft);margin:0 0 12px}
+.pool{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+button{font:inherit;color:inherit;cursor:pointer}
+.tile,.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:12px 14px;min-height:48px;box-shadow:0 3px 0 var(--ink);transition:transform .08s}
+.tile:active,.opt:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.tile:focus-visible,.opt:focus-visible,.btn:focus-visible{outline:4px solid var(--sun);outline-offset:2px}
+.line{list-style:none;margin:10px 0;padding:0}
+.line li{background:var(--green2);border:2px solid var(--green);border-radius:14px;padding:10px 12px;margin:6px 0;display:flex;gap:10px;align-items:center}
+.num{flex:none;background:var(--green);color:#fff;border-radius:99px;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.stat{font-weight:700;color:var(--teal)}
+.msg{border-radius:14px;padding:0;margin-top:10px}
+.msg.good{background:var(--green2);border:2px solid var(--green);padding:10px 12px}
+.msg.bad{background:var(--coral2);border:2px solid var(--coral);padding:10px 12px}
+.shake{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-4px)}}
+.qprog{font-size:14px;color:var(--soft);font-weight:700}
+.bar{display:block;height:8px;background:var(--line);border-radius:99px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--teal);border-radius:99px}
+.qtext{font-size:19px;font-weight:700;margin:12px 0}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt:disabled{cursor:default;box-shadow:none;opacity:.75}
+.opt.right{background:var(--green2);border-color:var(--green);opacity:1}
+.opt.wrong{background:var(--coral2);border-color:var(--coral);opacity:1}
+.btn{display:inline-block;background:var(--coral);color:#fff;border:0;border-radius:99px;padding:12px 22px;font-weight:700;margin:12px 8px 0 0;text-decoration:none;min-height:48px}
+.btn.alt{background:var(--ink)}
+.btn.ghost{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.stars{font-size:40px;letter-spacing:6px;margin:4px 0}
+.end{text-align:center}
+.end p{margin:6px 0}
+.nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.grid{display:grid;gap:12px}
+.pg{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px;box-shadow:0 4px 0 var(--ink)}
+.pg .e{flex:none;width:52px;height:52px;border-radius:14px;background:var(--sun);display:flex;align-items:center;justify-content:center;font-size:26px}
+.pg b{display:block;font-size:18px}
+.pg small{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){.shake{animation:none}.tile,.opt{transition:none}}
+</style></head><body><div class="wrap">
+<header class="top"><div class="row"><a href="index.html">&larr; All pages</a><span class="pill">Page 1 of 6</span></div><h1>🌍 WTO and its Objectives</h1><p>What the World Trade Organisation does for world trade.</p></header>
+<section class="how"><h2>How to play</h2><ol><li><b>Read first.</b> Go through the concept cards below. Take your time.</li><li><b>Game:</b> Tap the right answer in the quiz.</li><li><b>Wrong answer?</b> No problem. Read the explanation. It teaches you the point.</li><li>Try to get <b>3 stars</b>, then go to the next page.</li></ol></section>
+<section><h2><span class="tag">READ</span>Learn the concepts</h2>
+<p class="lead">WTO is like the <b>referee of world trade</b>. It makes the rules, watches the game and settles fights between countries.</p>
+<div class="facts"><span>Full form: World Trade Organisation</span><span>Started: 1 January 1995</span><span>HQ: Geneva, Switzerland</span><span>Members: 164 in your notes (166 today)</span></div>
+<div class="card"><h3><span class="n">1</span><span>Administering trade agreements</span></h3><div>WTO gives one legal rule book for trade among countries. Good trade helps raise living standards and create jobs.</div><div class="eg"><b>Example:</b> Jaise cricket mein ICC ke rules sab teams maanti hain, waise hi trade mein WTO ke rules sab member desh maante hain.</div></div>
+<div class="card"><h3><span class="n">2</span><span>Dispute resolution</span></h3><div>If two member countries fight over trade, WTO gives a proper and fair (impartial) way to solve it.</div><div class="eg"><b>Example:</b> Jaise class mein do bachchon ka jhagda teacher bina side liye suljhati hai, waise WTO do deshon ka trade jhagda suljhata hai.</div></div>
+<div class="card"><h3><span class="n">3</span><span>Reducing trade barriers</span></h3><div>WTO tries to reduce <b>tariff</b> barriers (tax on imports) and <b>non-tariff</b> barriers like <b>quotas</b> (limit on quantity).</div><div class="eg"><b>Example:</b> Tariff = bahar se aane wale phone par extra tax. Quota = 'saal mein sirf 1000 ton seb hi aa sakte hain' jaisi limit.</div></div>
+<div class="card"><h3><span class="n">4</span><span>Eliminating discriminatory treatment</span></h3><div>No favourites. A country should treat all trading partners in the same fair way.</div><div class="eg"><b>Example:</b> Dukaandaar ek customer ko sasta aur doosre ko mehnga nahi bech sakta. Sabke liye same rule.</div></div>
+<div class="card"><h3><span class="n">5</span><span>Assisting developing nations</span></h3><div>Developing countries get special rights, like <b>longer time</b> to follow agreements. This builds their trading capacity and makes trade inclusive.</div><div class="eg"><b>Example:</b> Jaise chhote bachche ko race mein thoda aage se start milta hai, waise developing deshon ko zyada time milta hai.</div></div>
+<div class="card"><h3><span class="n">6</span><span>Promoting sustainable development</span></h3><div>Trade policies should work together with environment policies. Grow today without spoiling tomorrow.</div><div class="eg"><b>Example:</b> Vyapar badhao, par jungle aur nadi ko nuksaan pahunchaye bina.</div></div>
+<div class="card"><h3><span class="n">7</span><span>Protecting the environment</span></h3><div>WTO aims to protect the environment while trade grows.</div><div class="eg"><b>Example:</b> Paisa kamana theek hai, par hawa aur paani ganda karke nahi.</div></div>
+<div class="card"><h3><span class="n">8</span><span>Technical assistance</span></h3><div>WTO gives training and expert help to developing countries so they can take part in trade and environment talks and grow.</div><div class="eg"><b>Example:</b> Jaise senior student junior ko project banana sikhata hai.</div></div>
+<div class="card"><h3><span class="n">9</span><span>TRIPS (Trade Related Intellectual Property Rights)</span></h3><div>Protects trade in knowledge and innovation: know-how, trade secrets and information given to government agencies.</div><div class="eg"><b>Example:</b> Kisi company ka secret recipe ya nayi dawai ka formula koi doosra chura kar nahi bech sakta.</div></div>
+<div class="card"><h3><span class="n">10</span><span>Maintaining global stability</span></h3><div>The main and overall objective: keep the world economy stable.</div><div class="eg"><b>Example:</b> Agar sab desh rules se trade karein to achanak jhatke kam lagte hain.</div></div>
+<div class="card"><h3><span class="n">11</span><span>Establishing trade rules</span></h3><div>WTO makes rules and regulations so that trade is <b>predictable</b> and <b>transparent</b>.</div><div class="eg"><b>Example:</b> Jab game ke rules pehle se pata hon, to sab bina darr ke khel sakte hain.</div></div>
+</section>
+<section><h2><span class="tag">GAME</span>Quick quiz</h2><div id="qbox"></div></section>
+<div class="nav"><a class="btn ghost" href="index.html">&larr; All pages</a><a class="btn alt" href="page2-export-steps-1-7.html">Next page &rarr;</a></div>
+</div><script>
+const D={"order": null, "quiz": [{"q": "India and another country are fighting over a trade rule. Which WTO objective helps here?", "opts": ["Dispute resolution", "TRIPS", "Technical assistance", "Protecting the environment"], "ex": "WTO gives a structured and impartial way to settle trade fights between member countries."}, {"q": "Tariffs and quotas are examples of...", "opts": ["Trade barriers", "Trade agreements", "Trade secrets", "Trade enquiries"], "ex": "A tariff is a tax on imports and a quota is a limit on quantity. Both block trade, so WTO tries to reduce them."}, {"q": "What is a quota?", "opts": ["A limit on how much of a good can come in", "A tax on imported goods", "A certificate for exporters", "A fight between two countries"], "ex": "A quota is a non-tariff barrier. It fixes the maximum quantity. A tax on imports is called a tariff."}, {"q": "What does TRIPS protect?", "opts": ["Knowledge like know-how and trade secrets", "Ships and ports", "Farm land of poor countries", "Loans given by banks"], "ex": "TRIPS means Trade Related Intellectual Property Rights. It protects ideas, know-how, trade secrets and information given to government agencies."}, {"q": "Developing countries get a longer time to follow agreements. Which objective is this?", "opts": ["Assisting developing nations", "Reducing trade barriers", "Establishing trade rules", "Dispute resolution"], "ex": "WTO gives special rights to developing countries so they can build trading capacity. Longer time periods are one such right."}, {"q": "Where is the WTO headquarters?", "opts": ["Geneva, Switzerland", "New York, USA", "Paris, France", "New Delhi, India"], "ex": "The WTO head office is in Geneva, Switzerland."}, {"q": "When did the WTO start?", "opts": ["1 January 1995", "15 August 1947", "1 January 2005", "26 January 1950"], "ex": "WTO started on 1 January 1995. It took the place of GATT."}, {"q": "'No favourites. Treat all trading partners the same.' Which objective is this?", "opts": ["Eliminating discriminatory treatment", "Technical assistance", "Protecting the environment", "TRIPS"], "ex": "Discrimination means treating some partners better than others. WTO wants to remove this."}, {"q": "WTO made trade predictable and transparent. How?", "opts": ["By establishing trade rules and regulations", "By giving loans to exporters", "By owning ships and ports", "By fixing prices of goods"], "ex": "Clear rules that everyone knows in advance make trade predictable and transparent."}, {"q": "WTO trains officers of developing countries to take part in trade talks. This is...", "opts": ["Technical assistance", "Dispute resolution", "Reducing trade barriers", "Maintaining global stability"], "ex": "Technical assistance means training and expert help so developing countries can join negotiations and grow."}, {"q": "What is the main and overall objective of the WTO?", "opts": ["To keep the global economy stable", "To collect taxes from all countries", "To stop all imports", "To sell goods to countries"], "ex": "All the other objectives together serve one big goal: high stability in the global economy."}], "next": "page2-export-steps-1-7.html"};
+const $=s=>document.querySelector(s);
+function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function stars(n){return '\u2B50'.repeat(n)+'\u2606'.repeat(3-n);}
+
+function initOrder(){
+  const O=D.order;if(!O)return;
+  const pool=$('#pool'),line=$('#line'),msg=$('#omsg'),stat=$('#ostat'),end=$('#oend');
+  let next=0,miss=0;
+  function status(){stat.textContent=next<O.steps.length?'Tap step '+(O.start+next)+'. Done: '+next+' of '+O.steps.length:'';}
+  function draw(){
+    pool.innerHTML='';line.innerHTML='';end.innerHTML='';msg.className='msg';msg.innerHTML='';next=0;miss=0;
+    shuffle(O.steps.map((s,i)=>i)).forEach(i=>{
+      const b=el('button','tile',O.steps[i].t);b.type='button';b.onclick=()=>pick(i,b);pool.appendChild(b);
+    });
+    status();
+  }
+  function pick(i,b){
+    if(i===next){
+      b.remove();
+      line.appendChild(el('li','','<span class="num">'+(O.start+next)+'</span><span>'+O.steps[i].t+'</span>'));
+      msg.className='msg good';msg.innerHTML='<b>Correct!</b> '+O.steps[i].why;
+      next++;
+      if(next===O.steps.length){
+        const s=miss===0?3:(miss<=2?2:1);
+        end.innerHTML='<div class="end"><div class="stars">'+stars(s)+'</div><p><b>All steps in order!</b> Wrong taps: '+miss+'</p></div>';
+        const r=el('button','btn ghost','Play again');r.type='button';r.onclick=draw;end.firstChild.appendChild(r);
+      }
+    }else{
+      miss++;
+      b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');
+      msg.className='msg bad';
+      msg.innerHTML='<b>Not yet.</b> "'+O.steps[i].t+'" comes later.<br><b>Clue for step '+(O.start+next)+':</b> '+O.steps[next].why;
+    }
+    status();
+  }
+  draw();
+}
+
+function initQuiz(){
+  const box=$('#qbox');let list,idx,score,wrong;
+  function start(qs){list=shuffle(qs);idx=0;score=0;wrong=[];show();}
+  function show(){
+    const q=list[idx];box.innerHTML='';
+    box.appendChild(el('div','qprog','Question '+(idx+1)+' of '+list.length+'<span class="bar"><i style="width:'+(idx/list.length*100)+'%"></i></span>'));
+    box.appendChild(el('p','qtext',q.q));
+    const opts=el('div','opts'),fb=el('div','msg');fb.setAttribute('aria-live','polite');
+    let okBtn=null;
+    shuffle(q.opts.map((t,i)=>({t:t,ok:i===0}))).forEach(o=>{
+      const b=el('button','opt',o.t);b.type='button';if(o.ok)okBtn=b;
+      b.onclick=()=>{
+        opts.querySelectorAll('button').forEach(x=>{x.disabled=true;});
+        okBtn.classList.add('right');
+        if(o.ok){score++;fb.className='msg good';fb.innerHTML='<b>Correct!</b> '+q.ex;}
+        else{wrong.push(q);b.classList.add('wrong');fb.className='msg bad';fb.innerHTML='<b>Not quite.</b> Right answer: <b>'+q.opts[0]+'</b><br><b>Why:</b> '+q.ex;}
+        const n=el('button','btn',idx+1<list.length?'Next question':'See my score');n.type='button';
+        n.onclick=()=>{idx++;if(idx<list.length)show();else finish();};
+        box.appendChild(n);n.focus();
+      };
+      opts.appendChild(b);
+    });
+    box.appendChild(opts);box.appendChild(fb);
+  }
+  function finish(){
+    const pct=score/list.length,s=pct>=0.9?3:(pct>=0.6?2:1);
+    const line=s===3?'Superb! You know this page.':(s===2?'Good work. Read the cards once more and try again.':'Keep going. Read the cards on top and try again.');
+    box.innerHTML='';
+    const e=el('div','end','<div class="stars">'+stars(s)+'</div><p class="qtext">You got '+score+' out of '+list.length+'</p><p>'+line+'</p>');
+    if(wrong.length){const w=el('button','btn','Practise my '+wrong.length+' wrong one'+(wrong.length>1?'s':''));w.type='button';const ws=wrong.slice();w.onclick=()=>start(ws);e.appendChild(w);}
+    const r=el('button','btn ghost','Play full quiz again');r.type='button';r.onclick=()=>start(D.quiz);e.appendChild(r);
+    if(D.next){const a=el('a','btn alt','Next page');a.href=D.next;e.appendChild(a);}
+    box.appendChild(e);
+  }
+  start(D.quiz);
+}
+initOrder();initQuiz();
+</script></body></html>
