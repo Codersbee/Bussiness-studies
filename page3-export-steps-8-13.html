@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page 3: Export Procedure: Steps 8 to 13</title><style>
+:root{--bg:#FFF8EC;--ink:#1F2A44;--soft:#5B6478;--teal:#0F8B8D;--teal2:#E2F4F3;--coral:#E4553F;--coral2:#FDE9E5;--sun:#FFC94A;--sun2:#FFF1C9;--green:#23874C;--green2:#E3F5EA;--card:#fff;--line:#EADFCB}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 ui-rounded,"Trebuchet MS","Segoe UI",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px 16px 60px}
+a{color:var(--teal)}
+.top{background:var(--teal);color:#fff;border-radius:22px;padding:18px 20px 22px;margin-bottom:18px}
+.top .row{display:flex;justify-content:space-between;align-items:center;font-size:14px;margin-bottom:10px}
+.top a{color:#fff;text-decoration:none;background:rgba(255,255,255,.18);padding:6px 12px;border-radius:99px}
+.top .pill{background:var(--sun);color:var(--ink);padding:4px 12px;border-radius:99px;font-weight:700}
+h1{margin:0;font-size:28px;line-height:1.2;text-wrap:balance}
+.top p{margin:6px 0 0;opacity:.92}
+h2{font-size:21px;margin:0 0 10px;line-height:1.25}
+h2 .tag{display:inline-block;background:var(--ink);color:#fff;font-size:13px;padding:3px 10px;border-radius:99px;margin-right:8px;vertical-align:middle;letter-spacing:.03em}
+section{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:18px;margin-bottom:18px}
+.how{background:var(--sun2);border-color:var(--sun)}
+.how ol{margin:0;padding-left:22px}
+.how li{margin:4px 0}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.facts span{background:var(--teal2);border-radius:12px;padding:6px 12px;font-size:15px}
+.mn{background:var(--ink);color:#fff;border-radius:16px;padding:14px 16px;margin:0 0 14px}
+.mn b{display:block;font-size:22px;letter-spacing:.12em;color:var(--sun)}
+.mn small{font-size:14px;opacity:.9}
+.card{border:2px solid var(--line);border-radius:16px;padding:12px 14px;margin:10px 0}
+.card h3{margin:0 0 4px;font-size:18px;display:flex;gap:8px;align-items:baseline}
+.card h3 .n{flex:none;background:var(--coral);color:#fff;border-radius:99px;min-width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-size:15px}
+.card p{margin:4px 0}
+.card ul{margin:4px 0;padding-left:20px}
+.eg{background:var(--teal2);border-left:5px solid var(--teal);border-radius:8px;padding:8px 10px;margin-top:8px;font-size:15.5px}
+.eg b{color:var(--teal)}
+.lead{color:var(--soft);margin:0 0 12px}
+.pool{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+button{font:inherit;color:inherit;cursor:pointer}
+.tile,.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:12px 14px;min-height:48px;box-shadow:0 3px 0 var(--ink);transition:transform .08s}
+.tile:active,.opt:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.tile:focus-visible,.opt:focus-visible,.btn:focus-visible{outline:4px solid var(--sun);outline-offset:2px}
+.line{list-style:none;margin:10px 0;padding:0}
+.line li{background:var(--green2);border:2px solid var(--green);border-radius:14px;padding:10px 12px;margin:6px 0;display:flex;gap:10px;align-items:center}
+.num{flex:none;background:var(--green);color:#fff;border-radius:99px;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.stat{font-weight:700;color:var(--teal)}
+.msg{border-radius:14px;padding:0;margin-top:10px}
+.msg.good{background:var(--green2);border:2px solid var(--green);padding:10px 12px}
+.msg.bad{background:var(--coral2);border:2px solid var(--coral);padding:10px 12px}
+.shake{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-4px)}}
+.qprog{font-size:14px;color:var(--soft);font-weight:700}
+.bar{display:block;height:8px;background:var(--line);border-radius:99px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--teal);border-radius:99px}
+.qtext{font-size:19px;font-weight:700;margin:12px 0}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt:disabled{cursor:default;box-shadow:none;opacity:.75}
+.opt.right{background:var(--green2);border-color:var(--green);opacity:1}
+.opt.wrong{background:var(--coral2);border-color:var(--coral);opacity:1}
+.btn{display:inline-block;background:var(--coral);color:#fff;border:0;border-radius:99px;padding:12px 22px;font-weight:700;margin:12px 8px 0 0;text-decoration:none;min-height:48px}
+.btn.alt{background:var(--ink)}
+.btn.ghost{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.stars{font-size:40px;letter-spacing:6px;margin:4px 0}
+.end{text-align:center}
+.end p{margin:6px 0}
+.nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.grid{display:grid;gap:12px}
+.pg{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px;box-shadow:0 4px 0 var(--ink)}
+.pg .e{flex:none;width:52px;height:52px;border-radius:14px;background:var(--sun);display:flex;align-items:center;justify-content:center;font-size:26px}
+.pg b{display:block;font-size:18px}
+.pg small{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){.shake{animation:none}.tile,.opt{transition:none}}
+</style></head><body><div class="wrap">
+<header class="top"><div class="row"><a href="index.html">&larr; All pages</a><span class="pill">Page 3 of 6</span></div><h1>🚢 Export Procedure: Steps 8 to 13</h1><p>From GST clearance to customs clearance at the port.</p></header>
+<section class="how"><h2>How to play</h2><ol><li><b>Read first.</b> Go through the concept cards below. Take your time.</li><li><b>Game 1:</b> Tap the steps in the right order.</li><li><b>Game 2:</b> Tap the right answer in the quiz.</li><li><b>Wrong answer?</b> No problem. Read the explanation. It teaches you the point.</li><li>Try to get <b>3 stars</b>, then go to the next page.</li></ol></section>
+<section><h2><span class="tag">READ</span>Learn the concepts</h2>
+<p class="lead">Riya's necklaces are ready. Now she has to get them cleared, packed, insured and sent to the port.</p>
+<div class="facts"><span>Goods are ready and checked</span><span>Now they must reach the ship</span><span>Many papers are needed here</span></div>
+<div class="mn"><small>Memory code</small><b>RRA OOPP GOR PICO PPS</b><small>On this page we learn: <b>G O R P I C</b></small></div>
+<div class="card"><h3><span class="n">8</span><span>GST clearance</span></h3><div>Exported goods are generally exempt from GST. If GST is already paid, the exporter can apply for a <b>refund</b>.</div><div class="eg"><b>Example:</b> Sarkar chahti hai ki export badhe, isliye export ke maal par GST nahi lagta. Lag gaya to wapas mil jaata hai.</div></div>
+<div class="card"><h3><span class="n">9</span><span>Obtaining Certificate of Origin</span></h3><div>It is proof that goods are made in the exporting country. Importing countries give <b>tariff concessions</b> (less tax) to goods from some countries. The importer needs this certificate to claim them. It is got from the <b>trade consulate</b> in the exporter's country.</div><div class="eg"><b>Example:</b> Jaise 'Made in India' ka pakka saboot. Isse Emma ko London mein kam tax dena padega.</div></div>
+<div class="card"><h3><span class="n">10</span><span>Reservation of shipping space</span></h3><div>The exporter applies to a shipping company. The company issues a <b>Shipping Order</b>. It is an instruction to the <b>captain</b> to receive the goods after customs clearance.</div><div class="eg"><b>Example:</b> Jaise train mein seat book karte hain, waise jahaz mein maal ke liye jagah book hoti hai.</div></div>
+<div class="card"><h3><span class="n">11</span><span>Packing and forwarding</span></h3><div>Goods are packed and marked with the importer's name and address, weight, port of shipment and destination. If sent to the port by rail, a <b>Railway Receipt</b> is given. If by air, an <b>Airway Bill</b>. These act as title of goods. The exporter endorses it to his agent, who takes delivery at the port.</div><div class="eg"><b>Example:</b> Jaise courier ke dabbe par naam aur pata likhte hain aur receipt milti hai.</div></div>
+<div class="card"><h3><span class="n">12</span><span>Insurance of goods</span></h3><div>The exporter insures the goods against loss or damage due to <b>perils of the sea</b> (storm, sinking, fire).</div><div class="eg"><b>Example:</b> Agar toofan mein maal doob jaaye to insurance company paisa degi.</div></div>
+<div class="card"><h3><span class="n">13</span><span>Customs clearance</span></h3><div>Goods must be cleared by customs before loading.<ul><li>The exporter prepares a <b>Shipping Bill</b> with details of goods, port of destination, port of shipment, and exporter's name and address.</li><li>He submits documents to the <b>Customs Appraiser</b>. Remember <b>CCCLEMS</b>: Certificate of origin, Certificate of inspection, Commercial invoice, Letter of credit, Export order, Marine insurance, Shipping bill (5 copies).</li><li>Then the <b>Port Superintendent</b> gives a <b>Carting Order</b>. It tells the gate staff to let the goods enter the port.</li></ul></div><div class="eg"><b>Example:</b> Jaise airport par security check ke baad hi andar jaane dete hain, waise customs check ke baad hi maal port mein jaata hai.</div></div>
+</section>
+<section><h2><span class="tag">GAME 1</span>Put the steps in order</h2><p class="lead">Tap the step that comes next. A wrong tap gives you a clue.</p><p class="stat" id="ostat"></p><ol class="line" id="line"></ol><div class="pool" id="pool"></div><div class="msg" id="omsg" aria-live="polite"></div><div id="oend"></div></section>
+<section><h2><span class="tag">GAME 2</span>Quick quiz</h2><div id="qbox"></div></section>
+<div class="nav"><a class="btn ghost" href="page2-export-steps-1-7.html">&larr; Previous page</a><a class="btn alt" href="page4-export-steps-14-17.html">Next page &rarr;</a></div>
+</div><script>
+const D={"order": {"start": 8, "steps": [{"t": "GST clearance", "why": "Right after inspection, the tax side is cleared. Export goods are exempt from GST."}, {"t": "Obtaining Certificate of Origin", "why": "The exporter gets proof that goods are made in his country, so the importer can claim tariff concessions."}, {"t": "Reservation of shipping space", "why": "Now a place on the ship is booked. The shipping company issues a Shipping Order."}, {"t": "Packing and forwarding", "why": "Once space is booked, goods are packed, marked and sent to the port."}, {"t": "Insurance of goods", "why": "Before the sea journey, goods are insured against perils of the sea."}, {"t": "Customs clearance", "why": "Last on this page: customs must clear the goods before they are loaded. Shipping Bill and Carting Order come here."}]}, "quiz": [{"q": "What does a Certificate of Origin prove?", "opts": ["Goods are made in the exporting country", "Goods are of top quality", "Goods are insured", "Freight has been paid"], "ex": "Origin means where something comes from. This certificate proves the country where goods were made."}, {"q": "Why does the importer want the Certificate of Origin?", "opts": ["To get tariff concessions", "To get a bank loan", "To book a ship", "To pay GST"], "ex": "Some countries charge less import tax on goods from particular countries. The certificate is needed to claim this."}, {"q": "A Shipping Order is an instruction to...", "opts": ["The captain, to receive goods on the ship", "The bank, to pay the exporter", "The gate staff, to open the port gate", "The importer, to pay duty"], "ex": "The shipping company issues the Shipping Order. It tells the captain to take the goods on board after customs clearance."}, {"q": "Who issues the Shipping Order?", "opts": ["The shipping company", "The customs appraiser", "The port superintendent", "The importer's bank"], "ex": "The exporter applies to the shipping company for space. The company accepts and issues the Shipping Order."}, {"q": "Marine insurance protects goods against...", "opts": ["Loss or damage due to perils of the sea", "Fall in the price of goods", "Delay in bank payment", "Higher customs duty"], "ex": "Sea travel has risks like storms and sinking. Insurance covers such loss or damage."}, {"q": "Which document does the exporter prepare for customs clearance?", "opts": ["Shipping Bill", "Bill of Entry", "Indent", "Mate's Receipt"], "ex": "The Shipping Bill has details of goods, ports and the exporter. Customs gives permission to export on its basis."}, {"q": "What is a Carting Order?", "opts": ["Permission for goods to enter the port", "Order from importer to buy goods", "Receipt given by the captain", "Bill for freight charges"], "ex": "The Port Superintendent issues it. It tells the gate staff to allow the goods inside the port."}, {"q": "To whom are the CCCLEMS documents submitted?", "opts": ["Customs Appraiser", "Captain of the ship", "GST Council", "Importer"], "ex": "The exporter submits these 7 documents to the Customs Appraiser to get customs clearance."}, {"q": "Goods go to the port by train. Which receipt does the exporter get?", "opts": ["Railway Receipt", "Airway Bill", "Mate's Receipt", "Bill of Lading"], "ex": "Rail authorities give a Railway Receipt. If goods go by air, it is an Airway Bill."}, {"q": "An exporter has already paid GST on export goods. What can he do?", "opts": ["Apply for a refund", "Nothing, the money is lost", "Ask the importer to pay it", "Cancel the export"], "ex": "Export goods are generally exempt from GST. If GST was paid, the exporter can claim a refund."}], "next": "page4-export-steps-14-17.html"};
+const $=s=>document.querySelector(s);
+function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function stars(n){return '\u2B50'.repeat(n)+'\u2606'.repeat(3-n);}
+
+function initOrder(){
+  const O=D.order;if(!O)return;
+  const pool=$('#pool'),line=$('#line'),msg=$('#omsg'),stat=$('#ostat'),end=$('#oend');
+  let next=0,miss=0;
+  function status(){stat.textContent=next<O.steps.length?'Tap step '+(O.start+next)+'. Done: '+next+' of '+O.steps.length:'';}
+  function draw(){
+    pool.innerHTML='';line.innerHTML='';end.innerHTML='';msg.className='msg';msg.innerHTML='';next=0;miss=0;
+    shuffle(O.steps.map((s,i)=>i)).forEach(i=>{
+      const b=el('button','tile',O.steps[i].t);b.type='button';b.onclick=()=>pick(i,b);pool.appendChild(b);
+    });
+    status();
+  }
+  function pick(i,b){
+    if(i===next){
+      b.remove();
+      line.appendChild(el('li','','<span class="num">'+(O.start+next)+'</span><span>'+O.steps[i].t+'</span>'));
+      msg.className='msg good';msg.innerHTML='<b>Correct!</b> '+O.steps[i].why;
+      next++;
+      if(next===O.steps.length){
+        const s=miss===0?3:(miss<=2?2:1);
+        end.innerHTML='<div class="end"><div class="stars">'+stars(s)+'</div><p><b>All steps in order!</b> Wrong taps: '+miss+'</p></div>';
+        const r=el('button','btn ghost','Play again');r.type='button';r.onclick=draw;end.firstChild.appendChild(r);
+      }
+    }else{
+      miss++;
+      b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');
+      msg.className='msg bad';
+      msg.innerHTML='<b>Not yet.</b> "'+O.steps[i].t+'" comes later.<br><b>Clue for step '+(O.start+next)+':</b> '+O.steps[next].why;
+    }
+    status();
+  }
+  draw();
+}
+
+function initQuiz(){
+  const box=$('#qbox');let list,idx,score,wrong;
+  function start(qs){list=shuffle(qs);idx=0;score=0;wrong=[];show();}
+  function show(){
+    const q=list[idx];box.innerHTML='';
+    box.appendChild(el('div','qprog','Question '+(idx+1)+' of '+list.length+'<span class="bar"><i style="width:'+(idx/list.length*100)+'%"></i></span>'));
+    box.appendChild(el('p','qtext',q.q));
+    const opts=el('div','opts'),fb=el('div','msg');fb.setAttribute('aria-live','polite');
+    let okBtn=null;
+    shuffle(q.opts.map((t,i)=>({t:t,ok:i===0}))).forEach(o=>{
+      const b=el('button','opt',o.t);b.type='button';if(o.ok)okBtn=b;
+      b.onclick=()=>{
+        opts.querySelectorAll('button').forEach(x=>{x.disabled=true;});
+        okBtn.classList.add('right');
+        if(o.ok){score++;fb.className='msg good';fb.innerHTML='<b>Correct!</b> '+q.ex;}
+        else{wrong.push(q);b.classList.add('wrong');fb.className='msg bad';fb.innerHTML='<b>Not quite.</b> Right answer: <b>'+q.opts[0]+'</b><br><b>Why:</b> '+q.ex;}
+        const n=el('button','btn',idx+1<list.length?'Next question':'See my score');n.type='button';
+        n.onclick=()=>{idx++;if(idx<list.length)show();else finish();};
+        box.appendChild(n);n.focus();
+      };
+      opts.appendChild(b);
+    });
+    box.appendChild(opts);box.appendChild(fb);
+  }
+  function finish(){
+    const pct=score/list.length,s=pct>=0.9?3:(pct>=0.6?2:1);
+    const line=s===3?'Superb! You know this page.':(s===2?'Good work. Read the cards once more and try again.':'Keep going. Read the cards on top and try again.');
+    box.innerHTML='';
+    const e=el('div','end','<div class="stars">'+stars(s)+'</div><p class="qtext">You got '+score+' out of '+list.length+'</p><p>'+line+'</p>');
+    if(wrong.length){const w=el('button','btn','Practise my '+wrong.length+' wrong one'+(wrong.length>1?'s':''));w.type='button';const ws=wrong.slice();w.onclick=()=>start(ws);e.appendChild(w);}
+    const r=el('button','btn ghost','Play full quiz again');r.type='button';r.onclick=()=>start(D.quiz);e.appendChild(r);
+    if(D.next){const a=el('a','btn alt','Next page');a.href=D.next;e.appendChild(a);}
+    box.appendChild(e);
+  }
+  start(D.quiz);
+}
+initOrder();initQuiz();
+</script></body></html>
