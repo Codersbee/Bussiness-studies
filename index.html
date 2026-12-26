@@ -1,0 +1,78 @@
+s<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>International Business Games</title><style>
+:root{--bg:#FFF8EC;--ink:#1F2A44;--soft:#5B6478;--teal:#0F8B8D;--teal2:#E2F4F3;--coral:#E4553F;--coral2:#FDE9E5;--sun:#FFC94A;--sun2:#FFF1C9;--green:#23874C;--green2:#E3F5EA;--card:#fff;--line:#EADFCB}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 ui-rounded,"Trebuchet MS","Segoe UI",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px 16px 60px}
+a{color:var(--teal)}
+.top{background:var(--teal);color:#fff;border-radius:22px;padding:18px 20px 22px;margin-bottom:18px}
+.top .row{display:flex;justify-content:space-between;align-items:center;font-size:14px;margin-bottom:10px}
+.top a{color:#fff;text-decoration:none;background:rgba(255,255,255,.18);padding:6px 12px;border-radius:99px}
+.top .pill{background:var(--sun);color:var(--ink);padding:4px 12px;border-radius:99px;font-weight:700}
+h1{margin:0;font-size:28px;line-height:1.2;text-wrap:balance}
+.top p{margin:6px 0 0;opacity:.92}
+h2{font-size:21px;margin:0 0 10px;line-height:1.25}
+h2 .tag{display:inline-block;background:var(--ink);color:#fff;font-size:13px;padding:3px 10px;border-radius:99px;margin-right:8px;vertical-align:middle;letter-spacing:.03em}
+section{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:18px;margin-bottom:18px}
+.how{background:var(--sun2);border-color:var(--sun)}
+.how ol{margin:0;padding-left:22px}
+.how li{margin:4px 0}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.facts span{background:var(--teal2);border-radius:12px;padding:6px 12px;font-size:15px}
+.mn{background:var(--ink);color:#fff;border-radius:16px;padding:14px 16px;margin:0 0 14px}
+.mn b{display:block;font-size:22px;letter-spacing:.12em;color:var(--sun)}
+.mn small{font-size:14px;opacity:.9}
+.card{border:2px solid var(--line);border-radius:16px;padding:12px 14px;margin:10px 0}
+.card h3{margin:0 0 4px;font-size:18px;display:flex;gap:8px;align-items:baseline}
+.card h3 .n{flex:none;background:var(--coral);color:#fff;border-radius:99px;min-width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-size:15px}
+.card p{margin:4px 0}
+.card ul{margin:4px 0;padding-left:20px}
+.eg{background:var(--teal2);border-left:5px solid var(--teal);border-radius:8px;padding:8px 10px;margin-top:8px;font-size:15.5px}
+.eg b{color:var(--teal)}
+.lead{color:var(--soft);margin:0 0 12px}
+.pool{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+button{font:inherit;color:inherit;cursor:pointer}
+.tile,.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:12px 14px;min-height:48px;box-shadow:0 3px 0 var(--ink);transition:transform .08s}
+.tile:active,.opt:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.tile:focus-visible,.opt:focus-visible,.btn:focus-visible{outline:4px solid var(--sun);outline-offset:2px}
+.line{list-style:none;margin:10px 0;padding:0}
+.line li{background:var(--green2);border:2px solid var(--green);border-radius:14px;padding:10px 12px;margin:6px 0;display:flex;gap:10px;align-items:center}
+.num{flex:none;background:var(--green);color:#fff;border-radius:99px;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.stat{font-weight:700;color:var(--teal)}
+.msg{border-radius:14px;padding:0;margin-top:10px}
+.msg.good{background:var(--green2);border:2px solid var(--green);padding:10px 12px}
+.msg.bad{background:var(--coral2);border:2px solid var(--coral);padding:10px 12px}
+.shake{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-4px)}}
+.qprog{font-size:14px;color:var(--soft);font-weight:700}
+.bar{display:block;height:8px;background:var(--line);border-radius:99px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--teal);border-radius:99px}
+.qtext{font-size:19px;font-weight:700;margin:12px 0}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt:disabled{cursor:default;box-shadow:none;opacity:.75}
+.opt.right{background:var(--green2);border-color:var(--green);opacity:1}
+.opt.wrong{background:var(--coral2);border-color:var(--coral);opacity:1}
+.btn{display:inline-block;background:var(--coral);color:#fff;border:0;border-radius:99px;padding:12px 22px;font-weight:700;margin:12px 8px 0 0;text-decoration:none;min-height:48px}
+.btn.alt{background:var(--ink)}
+.btn.ghost{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.stars{font-size:40px;letter-spacing:6px;margin:4px 0}
+.end{text-align:center}
+.end p{margin:6px 0}
+.nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.grid{display:grid;gap:12px}
+.pg{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px;box-shadow:0 4px 0 var(--ink)}
+.pg .e{flex:none;width:52px;height:52px;border-radius:14px;background:var(--sun);display:flex;align-items:center;justify-content:center;font-size:26px}
+.pg b{display:block;font-size:18px}
+.pg small{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){.shake{animation:none}.tile,.opt{transition:none}}
+</style></head><body><div class="wrap">
+<header class="top"><div class="row"><span class="pill">6 game pages</span></div><h1>International Business: Read and Play</h1><p>WTO, Export Procedure and Import Procedure, one page at a time.</p></header>
+<section class="how"><h2>How to use</h2><ol><li>Pick a page. Start with Page 1.</li><li>Read the concept cards on top.</li><li>Play the games below them.</li><li>If an answer is wrong, read the explanation and try again.</li><li>Get 3 stars and move to the next page.</li></ol></section>
+<div class="grid">
+<a class="pg" href="page1-wto-objectives.html"><span class="e">🌍</span><span><b>Page 1: WTO Objectives</b><small>What the World Trade Organisation does for world trade.</small></span></a>
+<a class="pg" href="page2-export-steps-1-7.html"><span class="e">📦</span><span><b>Page 2: Export: Steps 1 to 7</b><small>From the first enquiry to checking the quality of goods.</small></span></a>
+<a class="pg" href="page3-export-steps-8-13.html"><span class="e">🚢</span><span><b>Page 3: Export: Steps 8 to 13</b><small>From GST clearance to customs clearance at the port.</small></span></a>
+<a class="pg" href="page4-export-steps-14-17.html"><span class="e">💰</span><span><b>Page 4: Export: Steps 14 to 17</b><small>Goods are on the ship. Now the exporter collects papers and payment.</small></span></a>
+<a class="pg" href="page5-import-steps-1-5.html"><span class="e">🛬</span><span><b>Page 5: Import: Steps 1 to 5</b><small>From finding a seller abroad to getting a Letter of Credit.</small></span></a>
+<a class="pg" href="page6-import-steps-6-10.html"><span class="e">🏁</span><span><b>Page 6: Import: Steps 6 to 10</b><small>From arranging money to getting goods out of the port.</small></span></a>
+</div></div></body></html>
