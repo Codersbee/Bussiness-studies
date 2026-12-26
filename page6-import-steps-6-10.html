@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page 6: Import Procedure: Steps 6 to 10</title><style>
+:root{--bg:#FFF8EC;--ink:#1F2A44;--soft:#5B6478;--teal:#0F8B8D;--teal2:#E2F4F3;--coral:#E4553F;--coral2:#FDE9E5;--sun:#FFC94A;--sun2:#FFF1C9;--green:#23874C;--green2:#E3F5EA;--card:#fff;--line:#EADFCB}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 ui-rounded,"Trebuchet MS","Segoe UI",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px 16px 60px}
+a{color:var(--teal)}
+.top{background:var(--teal);color:#fff;border-radius:22px;padding:18px 20px 22px;margin-bottom:18px}
+.top .row{display:flex;justify-content:space-between;align-items:center;font-size:14px;margin-bottom:10px}
+.top a{color:#fff;text-decoration:none;background:rgba(255,255,255,.18);padding:6px 12px;border-radius:99px}
+.top .pill{background:var(--sun);color:var(--ink);padding:4px 12px;border-radius:99px;font-weight:700}
+h1{margin:0;font-size:28px;line-height:1.2;text-wrap:balance}
+.top p{margin:6px 0 0;opacity:.92}
+h2{font-size:21px;margin:0 0 10px;line-height:1.25}
+h2 .tag{display:inline-block;background:var(--ink);color:#fff;font-size:13px;padding:3px 10px;border-radius:99px;margin-right:8px;vertical-align:middle;letter-spacing:.03em}
+section{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:18px;margin-bottom:18px}
+.how{background:var(--sun2);border-color:var(--sun)}
+.how ol{margin:0;padding-left:22px}
+.how li{margin:4px 0}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.facts span{background:var(--teal2);border-radius:12px;padding:6px 12px;font-size:15px}
+.mn{background:var(--ink);color:#fff;border-radius:16px;padding:14px 16px;margin:0 0 14px}
+.mn b{display:block;font-size:22px;letter-spacing:.12em;color:var(--sun)}
+.mn small{font-size:14px;opacity:.9}
+.card{border:2px solid var(--line);border-radius:16px;padding:12px 14px;margin:10px 0}
+.card h3{margin:0 0 4px;font-size:18px;display:flex;gap:8px;align-items:baseline}
+.card h3 .n{flex:none;background:var(--coral);color:#fff;border-radius:99px;min-width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-size:15px}
+.card p{margin:4px 0}
+.card ul{margin:4px 0;padding-left:20px}
+.eg{background:var(--teal2);border-left:5px solid var(--teal);border-radius:8px;padding:8px 10px;margin-top:8px;font-size:15.5px}
+.eg b{color:var(--teal)}
+.lead{color:var(--soft);margin:0 0 12px}
+.pool{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+button{font:inherit;color:inherit;cursor:pointer}
+.tile,.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:12px 14px;min-height:48px;box-shadow:0 3px 0 var(--ink);transition:transform .08s}
+.tile:active,.opt:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.tile:focus-visible,.opt:focus-visible,.btn:focus-visible{outline:4px solid var(--sun);outline-offset:2px}
+.line{list-style:none;margin:10px 0;padding:0}
+.line li{background:var(--green2);border:2px solid var(--green);border-radius:14px;padding:10px 12px;margin:6px 0;display:flex;gap:10px;align-items:center}
+.num{flex:none;background:var(--green);color:#fff;border-radius:99px;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.stat{font-weight:700;color:var(--teal)}
+.msg{border-radius:14px;padding:0;margin-top:10px}
+.msg.good{background:var(--green2);border:2px solid var(--green);padding:10px 12px}
+.msg.bad{background:var(--coral2);border:2px solid var(--coral);padding:10px 12px}
+.shake{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-4px)}}
+.qprog{font-size:14px;color:var(--soft);font-weight:700}
+.bar{display:block;height:8px;background:var(--line);border-radius:99px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--teal);border-radius:99px}
+.qtext{font-size:19px;font-weight:700;margin:12px 0}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt:disabled{cursor:default;box-shadow:none;opacity:.75}
+.opt.right{background:var(--green2);border-color:var(--green);opacity:1}
+.opt.wrong{background:var(--coral2);border-color:var(--coral);opacity:1}
+.btn{display:inline-block;background:var(--coral);color:#fff;border:0;border-radius:99px;padding:12px 22px;font-weight:700;margin:12px 8px 0 0;text-decoration:none;min-height:48px}
+.btn.alt{background:var(--ink)}
+.btn.ghost{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.stars{font-size:40px;letter-spacing:6px;margin:4px 0}
+.end{text-align:center}
+.end p{margin:6px 0}
+.nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.grid{display:grid;gap:12px}
+.pg{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px;box-shadow:0 4px 0 var(--ink)}
+.pg .e{flex:none;width:52px;height:52px;border-radius:14px;background:var(--sun);display:flex;align-items:center;justify-content:center;font-size:26px}
+.pg b{display:block;font-size:18px}
+.pg small{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){.shake{animation:none}.tile,.opt{transition:none}}
+</style></head><body><div class="wrap">
+<header class="top"><div class="row"><a href="index.html">&larr; All pages</a><span class="pill">Page 6 of 6</span></div><h1>🏁 Import Procedure: Steps 6 to 10</h1><p>From arranging money to getting goods out of the port.</p></header>
+<section class="how"><h2>How to play</h2><ol><li><b>Read first.</b> Go through the concept cards below. Take your time.</li><li><b>Game 1:</b> Tap the steps in the right order.</li><li><b>Game 2:</b> Tap the right answer in the quiz.</li><li><b>Wrong answer?</b> No problem. Read the explanation. It teaches you the point.</li><li>Try to get <b>3 stars</b>, then go to the next page.</li></ol></section>
+<section><h2><span class="tag">READ</span>Learn the concepts</h2>
+<p class="lead">Mr Lee has shipped the toys. Aarav now has to arrange money, collect papers and clear the goods at the port.</p>
+<div class="facts"><span>Order is placed, LoC is given</span><span>Now goods travel to India</span><span>Last step: customs clearance</span></div>
+<div class="mn"><small>Memory code</small><b>TPOPO ARRA C</b><small>On this page we learn the last five: <b>A R R A C</b></small></div>
+<div class="card"><h3><span class="n">6</span><span>Arranging for finance</span></h3><div>The importer arranges money <b>in advance</b>. If goods lie uncleared at the port, he must pay a heavy penalty called <b>demurrage</b> (detention fee).</div><div class="eg"><b>Example:</b> Jaise parking mein gaadi zyada der khadi rahe to extra charge lagta hai, waise port par maal pada rahe to demurrage lagta hai.</div></div>
+<div class="card"><h3><span class="n">7</span><span>Receipt of shipment advice</span></h3><div>After loading the goods, the exporter sends a <b>Shipment Advice</b>. It gives the invoice number, bill of lading or airway bill number, date and name of the vessel.</div><div class="eg"><b>Example:</b> Jaise online order par message aata hai: 'Aapka parcel nikal gaya, tracking number yeh hai.'</div></div>
+<div class="card"><h3><span class="n">8</span><span>Retirement of import documents</span></h3><div>The exporter sends documents through the bank: bill of lading, packing list, certificate of origin, insurance, and a <b>Bill of Exchange</b>. The importer 'retires' (collects) them from the bank:<ul><li><b>At sight</b>: only against payment.</li><li><b>Against acceptance</b>: he accepts the bill and pays later.</li></ul></div><div class="eg"><b>Example:</b> Bank kehta hai: 'Paisa do ya bill par sign karo, tabhi kaagaz milenge.'</div></div>
+<div class="card"><h3><span class="n">9</span><span>Arrival of goods</span></h3><div>Goods reach the dock.<ul><li>The <b>captain</b> informs the dock officer. Details are recorded in the <b>Import General Manifest</b>.</li><li>Dock authorities inform the importer. He prepares a <b>Bill of Entry</b> with details of goods.</li><li>The importer submits the Bill of Entry to the <b>customs officer</b>.</li></ul></div><div class="eg"><b>Example:</b> Import General Manifest = jahaz mein aaye saare maal ki list. Bill of Entry = Aarav ka form: 'Mera yeh maal aaya hai.'</div></div>
+<div class="card"><h3><span class="n">10</span><span>Customs clearance</span></h3><div><ul><li>The <b>customs officer</b> examines the Bill of Entry and assesses customs duty.</li><li>The <b>appraiser</b> inspects goods as per the Bill of Entry.</li><li>The <b>importer</b> pays the duty.</li><li>The <b>dock superintendent</b> does the physical examination.</li><li>The <b>port manager</b> accepts payment of dues and gives the <b>Release Order</b>.</li></ul>If duty is not paid, goods go to a <b>warehouse</b> and are delivered only after payment.</div><div class="eg"><b>Example:</b> Jaise airport par customs wale bag check karke tax lete hain, phir hi bahar jaane dete hain.</div></div>
+</section>
+<section><h2><span class="tag">GAME 1</span>Put the steps in order</h2><p class="lead">Tap the step that comes next. A wrong tap gives you a clue.</p><p class="stat" id="ostat"></p><ol class="line" id="line"></ol><div class="pool" id="pool"></div><div class="msg" id="omsg" aria-live="polite"></div><div id="oend"></div></section>
+<section><h2><span class="tag">GAME 2</span>Quick quiz</h2><div id="qbox"></div></section>
+<div class="nav"><a class="btn ghost" href="page5-import-steps-1-5.html">&larr; Previous page</a><a class="btn alt" href="index.html">All pages</a></div>
+</div><script>
+const D={"order": {"start": 6, "steps": [{"t": "Arranging for finance", "why": "Money is arranged in advance so that goods do not lie at the port and attract demurrage."}, {"t": "Receipt of shipment advice", "why": "When the exporter loads the goods, he sends a Shipment Advice to the importer."}, {"t": "Retirement of import documents", "why": "After shipment, documents come through the bank. The importer collects them by paying or accepting the bill."}, {"t": "Arrival of goods", "why": "The ship reaches the dock. Import General Manifest and Bill of Entry come here."}, {"t": "Customs clearance", "why": "The final step: duty is paid, goods are examined and the Release Order is given."}]}, "quiz": [{"q": "Why should the importer arrange finance in advance?", "opts": ["To avoid demurrage on goods lying at the port", "To get an export licence", "To pay the exporter's GST", "To book shipping space"], "ex": "If he cannot pay on time, goods stay at the port and a heavy penalty is charged."}, {"q": "What is demurrage?", "opts": ["Penalty for goods lying uncleared at the port", "Tax on exported goods", "Loan given before shipment", "Fee for a Letter of Credit"], "ex": "It is a detention fee. The longer the goods lie at the port, the more the importer pays."}, {"q": "Who sends the Shipment Advice?", "opts": ["The exporter, after loading the goods", "The customs officer", "The importer's bank", "The port manager"], "ex": "It tells the importer that goods are on the way."}, {"q": "What does a Shipment Advice contain?", "opts": ["Invoice number, bill of lading number, date and vessel name", "Customs duty to be paid", "The importer's bank balance", "The IEC number of the exporter"], "ex": "These details help the importer track and later claim the goods."}, {"q": "'Retirement of import documents' means...", "opts": ["Collecting documents from the bank by paying or accepting the bill", "Throwing away old papers", "Sending documents to the exporter", "Closing the bank account"], "ex": "The importer gets the documents at sight (on payment) or against acceptance (promise to pay later)."}, {"q": "What is the Import General Manifest?", "opts": ["A document with details of imported goods on the ship", "The order placed by the importer", "A receipt for customs duty", "A bank guarantee"], "ex": "When the ship arrives, the details of goods are recorded in the Import General Manifest."}, {"q": "Who prepares the Bill of Entry?", "opts": ["The importer", "The exporter", "The captain", "The port manager"], "ex": "The importer fills the Bill of Entry with details of goods and submits it to the customs officer."}, {"q": "Who inspects the goods as per the Bill of Entry?", "opts": ["The appraiser", "The importer's bank", "The exporter", "The trade association"], "ex": "The customs officer assesses the duty, then passes the Bill of Entry to the appraiser for inspection."}, {"q": "Which document finally lets the importer take the goods?", "opts": ["Release Order", "Carting Order", "Shipping Order", "Proforma Invoice"], "ex": "After duty and dues are paid, the port manager gives the Release Order."}, {"q": "What happens if the importer does not pay the customs duty?", "opts": ["Goods are moved to a warehouse", "Goods are sent back at once", "Goods are given free", "The exporter pays it"], "ex": "Goods stay in the warehouse and are delivered only when the duty is paid."}], "next": null};
+const $=s=>document.querySelector(s);
+function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function stars(n){return '\u2B50'.repeat(n)+'\u2606'.repeat(3-n);}
+
+function initOrder(){
+  const O=D.order;if(!O)return;
+  const pool=$('#pool'),line=$('#line'),msg=$('#omsg'),stat=$('#ostat'),end=$('#oend');
+  let next=0,miss=0;
+  function status(){stat.textContent=next<O.steps.length?'Tap step '+(O.start+next)+'. Done: '+next+' of '+O.steps.length:'';}
+  function draw(){
+    pool.innerHTML='';line.innerHTML='';end.innerHTML='';msg.className='msg';msg.innerHTML='';next=0;miss=0;
+    shuffle(O.steps.map((s,i)=>i)).forEach(i=>{
+      const b=el('button','tile',O.steps[i].t);b.type='button';b.onclick=()=>pick(i,b);pool.appendChild(b);
+    });
+    status();
+  }
+  function pick(i,b){
+    if(i===next){
+      b.remove();
+      line.appendChild(el('li','','<span class="num">'+(O.start+next)+'</span><span>'+O.steps[i].t+'</span>'));
+      msg.className='msg good';msg.innerHTML='<b>Correct!</b> '+O.steps[i].why;
+      next++;
+      if(next===O.steps.length){
+        const s=miss===0?3:(miss<=2?2:1);
+        end.innerHTML='<div class="end"><div class="stars">'+stars(s)+'</div><p><b>All steps in order!</b> Wrong taps: '+miss+'</p></div>';
+        const r=el('button','btn ghost','Play again');r.type='button';r.onclick=draw;end.firstChild.appendChild(r);
+      }
+    }else{
+      miss++;
+      b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');
+      msg.className='msg bad';
+      msg.innerHTML='<b>Not yet.</b> "'+O.steps[i].t+'" comes later.<br><b>Clue for step '+(O.start+next)+':</b> '+O.steps[next].why;
+    }
+    status();
+  }
+  draw();
+}
+
+function initQuiz(){
+  const box=$('#qbox');let list,idx,score,wrong;
+  function start(qs){list=shuffle(qs);idx=0;score=0;wrong=[];show();}
+  function show(){
+    const q=list[idx];box.innerHTML='';
+    box.appendChild(el('div','qprog','Question '+(idx+1)+' of '+list.length+'<span class="bar"><i style="width:'+(idx/list.length*100)+'%"></i></span>'));
+    box.appendChild(el('p','qtext',q.q));
+    const opts=el('div','opts'),fb=el('div','msg');fb.setAttribute('aria-live','polite');
+    let okBtn=null;
+    shuffle(q.opts.map((t,i)=>({t:t,ok:i===0}))).forEach(o=>{
+      const b=el('button','opt',o.t);b.type='button';if(o.ok)okBtn=b;
+      b.onclick=()=>{
+        opts.querySelectorAll('button').forEach(x=>{x.disabled=true;});
+        okBtn.classList.add('right');
+        if(o.ok){score++;fb.className='msg good';fb.innerHTML='<b>Correct!</b> '+q.ex;}
+        else{wrong.push(q);b.classList.add('wrong');fb.className='msg bad';fb.innerHTML='<b>Not quite.</b> Right answer: <b>'+q.opts[0]+'</b><br><b>Why:</b> '+q.ex;}
+        const n=el('button','btn',idx+1<list.length?'Next question':'See my score');n.type='button';
+        n.onclick=()=>{idx++;if(idx<list.length)show();else finish();};
+        box.appendChild(n);n.focus();
+      };
+      opts.appendChild(b);
+    });
+    box.appendChild(opts);box.appendChild(fb);
+  }
+  function finish(){
+    const pct=score/list.length,s=pct>=0.9?3:(pct>=0.6?2:1);
+    const line=s===3?'Superb! You know this page.':(s===2?'Good work. Read the cards once more and try again.':'Keep going. Read the cards on top and try again.');
+    box.innerHTML='';
+    const e=el('div','end','<div class="stars">'+stars(s)+'</div><p class="qtext">You got '+score+' out of '+list.length+'</p><p>'+line+'</p>');
+    if(wrong.length){const w=el('button','btn','Practise my '+wrong.length+' wrong one'+(wrong.length>1?'s':''));w.type='button';const ws=wrong.slice();w.onclick=()=>start(ws);e.appendChild(w);}
+    const r=el('button','btn ghost','Play full quiz again');r.type='button';r.onclick=()=>start(D.quiz);e.appendChild(r);
+    if(D.next){const a=el('a','btn alt','Next page');a.href=D.next;e.appendChild(a);}
+    box.appendChild(e);
+  }
+  start(D.quiz);
+}
+initOrder();initQuiz();
+</script></body></html>
