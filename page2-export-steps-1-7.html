@@ -1,0 +1,165 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page 2: Export Procedure: Steps 1 to 7</title><style>
+:root{--bg:#FFF8EC;--ink:#1F2A44;--soft:#5B6478;--teal:#0F8B8D;--teal2:#E2F4F3;--coral:#E4553F;--coral2:#FDE9E5;--sun:#FFC94A;--sun2:#FFF1C9;--green:#23874C;--green2:#E3F5EA;--card:#fff;--line:#EADFCB}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 ui-rounded,"Trebuchet MS","Segoe UI",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px 16px 60px}
+a{color:var(--teal)}
+.top{background:var(--teal);color:#fff;border-radius:22px;padding:18px 20px 22px;margin-bottom:18px}
+.top .row{display:flex;justify-content:space-between;align-items:center;font-size:14px;margin-bottom:10px}
+.top a{color:#fff;text-decoration:none;background:rgba(255,255,255,.18);padding:6px 12px;border-radius:99px}
+.top .pill{background:var(--sun);color:var(--ink);padding:4px 12px;border-radius:99px;font-weight:700}
+h1{margin:0;font-size:28px;line-height:1.2;text-wrap:balance}
+.top p{margin:6px 0 0;opacity:.92}
+h2{font-size:21px;margin:0 0 10px;line-height:1.25}
+h2 .tag{display:inline-block;background:var(--ink);color:#fff;font-size:13px;padding:3px 10px;border-radius:99px;margin-right:8px;vertical-align:middle;letter-spacing:.03em}
+section{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:18px;margin-bottom:18px}
+.how{background:var(--sun2);border-color:var(--sun)}
+.how ol{margin:0;padding-left:22px}
+.how li{margin:4px 0}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.facts span{background:var(--teal2);border-radius:12px;padding:6px 12px;font-size:15px}
+.mn{background:var(--ink);color:#fff;border-radius:16px;padding:14px 16px;margin:0 0 14px}
+.mn b{display:block;font-size:22px;letter-spacing:.12em;color:var(--sun)}
+.mn small{font-size:14px;opacity:.9}
+.card{border:2px solid var(--line);border-radius:16px;padding:12px 14px;margin:10px 0}
+.card h3{margin:0 0 4px;font-size:18px;display:flex;gap:8px;align-items:baseline}
+.card h3 .n{flex:none;background:var(--coral);color:#fff;border-radius:99px;min-width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-size:15px}
+.card p{margin:4px 0}
+.card ul{margin:4px 0;padding-left:20px}
+.eg{background:var(--teal2);border-left:5px solid var(--teal);border-radius:8px;padding:8px 10px;margin-top:8px;font-size:15.5px}
+.eg b{color:var(--teal)}
+.lead{color:var(--soft);margin:0 0 12px}
+.pool{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+button{font:inherit;color:inherit;cursor:pointer}
+.tile,.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:12px 14px;min-height:48px;box-shadow:0 3px 0 var(--ink);transition:transform .08s}
+.tile:active,.opt:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.tile:focus-visible,.opt:focus-visible,.btn:focus-visible{outline:4px solid var(--sun);outline-offset:2px}
+.line{list-style:none;margin:10px 0;padding:0}
+.line li{background:var(--green2);border:2px solid var(--green);border-radius:14px;padding:10px 12px;margin:6px 0;display:flex;gap:10px;align-items:center}
+.num{flex:none;background:var(--green);color:#fff;border-radius:99px;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.stat{font-weight:700;color:var(--teal)}
+.msg{border-radius:14px;padding:0;margin-top:10px}
+.msg.good{background:var(--green2);border:2px solid var(--green);padding:10px 12px}
+.msg.bad{background:var(--coral2);border:2px solid var(--coral);padding:10px 12px}
+.shake{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-4px)}}
+.qprog{font-size:14px;color:var(--soft);font-weight:700}
+.bar{display:block;height:8px;background:var(--line);border-radius:99px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--teal);border-radius:99px}
+.qtext{font-size:19px;font-weight:700;margin:12px 0}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt:disabled{cursor:default;box-shadow:none;opacity:.75}
+.opt.right{background:var(--green2);border-color:var(--green);opacity:1}
+.opt.wrong{background:var(--coral2);border-color:var(--coral);opacity:1}
+.btn{display:inline-block;background:var(--coral);color:#fff;border:0;border-radius:99px;padding:12px 22px;font-weight:700;margin:12px 8px 0 0;text-decoration:none;min-height:48px}
+.btn.alt{background:var(--ink)}
+.btn.ghost{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.stars{font-size:40px;letter-spacing:6px;margin:4px 0}
+.end{text-align:center}
+.end p{margin:6px 0}
+.nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.grid{display:grid;gap:12px}
+.pg{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px;box-shadow:0 4px 0 var(--ink)}
+.pg .e{flex:none;width:52px;height:52px;border-radius:14px;background:var(--sun);display:flex;align-items:center;justify-content:center;font-size:26px}
+.pg b{display:block;font-size:18px}
+.pg small{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){.shake{animation:none}.tile,.opt{transition:none}}
+</style></head><body><div class="wrap">
+<header class="top"><div class="row"><a href="index.html">&larr; All pages</a><span class="pill">Page 2 of 6</span></div><h1>📦 Export Procedure: Steps 1 to 7</h1><p>From the first enquiry to checking the quality of goods.</p></header>
+<section class="how"><h2>How to play</h2><ol><li><b>Read first.</b> Go through the concept cards below. Take your time.</li><li><b>Game 1:</b> Tap the steps in the right order.</li><li><b>Game 2:</b> Tap the right answer in the quiz.</li><li><b>Wrong answer?</b> No problem. Read the explanation. It teaches you the point.</li><li>Try to get <b>3 stars</b>, then go to the next page.</li></ol></section>
+<section><h2><span class="tag">READ</span>Learn the concepts</h2>
+<p class="lead">Imagine <b>Riya from Jaipur</b> sells handmade jewellery to <b>Emma in London</b>. Riya is the exporter. Emma is the importer.</p>
+<div class="facts"><span>Export = selling goods to another country</span><span>Exporter = seller</span><span>Importer = buyer</span><span>Total steps: 17</span></div>
+<div class="mn"><small>Memory code</small><b>RRA OOPP GOR PICO PPS</b><small>Each letter is one step. On this page we learn the first 7: <b>R R A O O P P</b></small></div>
+<div class="card"><h3><span class="n">1</span><span>Receipt of enquiry and sending quotation</span></h3><div>The importer asks about price, quality, quantity and terms. The exporter replies with a quotation called the <b>Proforma Invoice</b>.</div><div class="eg"><b>Example:</b> Emma poochti hai: '100 necklace kitne ke padenge?' Riya rate list bhejti hai. Yahi Proforma Invoice hai.</div></div>
+<div class="card"><h3><span class="n">2</span><span>Receipt of order (Indent)</span></h3><div>If the importer likes the quotation, she places the order. This order is called an <b>Indent</b>. It has price, quantity, goods, delivery terms and packing details.</div><div class="eg"><b>Example:</b> Emma kehti hai: 'Theek hai, 100 necklace bhej do.' Yeh order hi Indent hai.</div></div>
+<div class="card"><h3><span class="n">3</span><span>Assessing importer's creditworthiness</span></h3><div>The exporter wants to be sure of payment. So he asks for a <b>Letter of Credit (LoC)</b> from the importer's bank. The bank promises to pay on behalf of the importer.</div><div class="eg"><b>Example:</b> Riya sochti hai: 'Emma paise degi ya nahi?' Emma ka bank likh kar deta hai: 'Hum guarantee lete hain.'</div></div>
+<div class="card"><h3><span class="n">4</span><span>Obtaining export licence</span></h3><div>Three things are needed. Remember <b>IRE</b>:<ul><li><b>I</b>EC Number: Import Export Code, 10 digits. Apply to RIELA with documents <b>BCDD</b>: Bank receipt of fee, Certificate from banker, Details of personal record (PAN, address proof), Declaration about not exporting caution-list goods.</li><li><b>R</b>CMC: Registration cum Membership Certificate, valid for 5 years. Got from EPC, FIEO or EDA. It gives subsidy, tax and duty benefits.</li><li><b>E</b>CGC registration: Export Credit Guarantee Corporation. It protects overseas payment against risk and helps to get finance from banks.</li></ul></div><div class="eg"><b>Example:</b> Jaise gaadi chalane ke liye driving licence chahiye, waise export karne ke liye IEC number chahiye.</div></div>
+<div class="card"><h3><span class="n">5</span><span>Obtaining pre-shipment finance</span></h3><div>After getting the LoC, the exporter can take a loan from his bank. It is used for raw material, components, packaging, processing and transport.</div><div class="eg"><b>Example:</b> Riya ko moti aur dhaaga kharidne ke liye paise chahiye. Bank LoC dekh kar loan de deta hai.</div></div>
+<div class="card"><h3><span class="n">6</span><span>Production or procurement of goods</span></h3><div>The exporter either <b>manufactures</b> the goods or <b>procures</b> (buys) them from the market, exactly as per the export order.</div><div class="eg"><b>Example:</b> Riya ya to khud necklace banayegi, ya karigaron se kharidegi.</div></div>
+<div class="card"><h3><span class="n">7</span><span>Pre-shipment inspection</span></h3><div>Goods are checked so that quality matches the buyer's needs. It is compulsory under the <b>Quality Control and Inspection Act</b>. The <b>Export Inspection Council (EIC)</b> gives the <b>Inspection Certificate</b>.<br>3 methods:<ul><li><b>Consignment-wise inspection</b>: checked when goods are ready for despatch.</li><li><b>Self-certification</b>: reputed firms with marks like ISO 9000 check themselves, then EIC issues the certificate.</li><li><b>In-process quality control</b>: checked during production (raw material, technology, machines).</li></ul></div><div class="eg"><b>Example:</b> Jaise teacher copy check karke sign karti hai, waise EIC maal check karke certificate deta hai.</div></div>
+</section>
+<section><h2><span class="tag">GAME 1</span>Put the steps in order</h2><p class="lead">Tap the step that comes next. A wrong tap gives you a clue.</p><p class="stat" id="ostat"></p><ol class="line" id="line"></ol><div class="pool" id="pool"></div><div class="msg" id="omsg" aria-live="polite"></div><div id="oend"></div></section>
+<section><h2><span class="tag">GAME 2</span>Quick quiz</h2><div id="qbox"></div></section>
+<div class="nav"><a class="btn ghost" href="page1-wto-objectives.html">&larr; Previous page</a><a class="btn alt" href="page3-export-steps-8-13.html">Next page &rarr;</a></div>
+</div><script>
+const D={"order": {"start": 1, "steps": [{"t": "Receipt of enquiry and sending quotation", "why": "Everything starts when the importer asks about price and the exporter sends a Proforma Invoice."}, {"t": "Receipt of order (Indent)", "why": "Once the importer likes the quotation, she places the order, called the Indent."}, {"t": "Assessing importer's creditworthiness", "why": "After the order comes, the exporter makes sure he will be paid. He asks for a Letter of Credit."}, {"t": "Obtaining export licence", "why": "With payment safe, the exporter completes legal papers: IEC number, RCMC and ECGC (IRE)."}, {"t": "Obtaining pre-shipment finance", "why": "Now the exporter needs money to make the goods, so he takes a loan against the LoC."}, {"t": "Production or procurement of goods", "why": "With money in hand, the exporter makes or buys the goods."}, {"t": "Pre-shipment inspection", "why": "Goods can be checked for quality only after they are made. EIC gives the Inspection Certificate."}]}, "quiz": [{"q": "The exporter's reply to an enquiry is called...", "opts": ["Proforma Invoice", "Indent", "Bill of Lading", "Shipping Bill"], "ex": "The quotation sent by the exporter is the Proforma Invoice. It tells price, quality and terms."}, {"q": "What is an Indent?", "opts": ["The order placed by the importer", "The loan taken by the exporter", "The tax paid at the port", "The certificate of quality"], "ex": "When the importer is happy with the quotation, she places an order. That order is the Indent."}, {"q": "Who gives the Letter of Credit?", "opts": ["The importer's bank", "The exporter's bank", "The customs office", "The shipping company"], "ex": "The importer's bank promises to pay the exporter on behalf of the importer. This lowers the payment risk."}, {"q": "How many digits are there in the IEC number?", "opts": ["10", "6", "12", "16"], "ex": "IEC means Import Export Code. It is a 10 digit number and is needed before starting export."}, {"q": "IRE helps us remember the three needs for an export licence. What are they?", "opts": ["IEC number, RCMC, ECGC", "Invoice, Receipt, Enquiry", "Indent, Refund, Exchange", "Insurance, Railway receipt, EIC"], "ex": "I = IEC number, R = RCMC (Registration cum Membership Certificate), E = ECGC registration."}, {"q": "Which body protects the exporter if the foreign buyer does not pay?", "opts": ["ECGC", "EIC", "FIEO", "RIELA"], "ex": "ECGC is the Export Credit Guarantee Corporation. It covers the risk of overseas payment."}, {"q": "Why does an exporter take RCMC?", "opts": ["To get subsidy, tax and duty benefits", "To book space on a ship", "To check the quality of goods", "To get foreign currency"], "ex": "RCMC is taken from an Export Promotion Council, FIEO or EDA. It lets the exporter claim benefits. It is valid for 5 years."}, {"q": "Pre-shipment finance is used for...", "opts": ["Buying raw material and paying for packing and processing", "Paying the importer's customs duty", "Buying a ship", "Paying the importer's bank"], "ex": "It is a loan taken before shipping the goods, to produce and pack them."}, {"q": "Who gives the Inspection Certificate?", "opts": ["Export Inspection Council (EIC)", "Export Credit Guarantee Corporation (ECGC)", "GST Council", "Port Superintendent"], "ex": "EIC checks the goods under the Quality Control and Inspection Act and issues the certificate."}, {"q": "Which one is NOT a method of pre-shipment inspection?", "opts": ["Port-wise inspection", "Consignment-wise inspection", "Self-certification", "In-process quality control"], "ex": "The three methods are consignment-wise inspection, self-certification and in-process quality control."}, {"q": "A reputed firm with ISO 9000 checks its own goods. Which method is this?", "opts": ["Self-certification", "Consignment-wise inspection", "In-process quality control", "Customs appraisal"], "ex": "Trusted firms inspect on their own and then go to EIC for the certificate. This is self-certification."}], "next": "page3-export-steps-8-13.html"};
+const $=s=>document.querySelector(s);
+function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function stars(n){return '\u2B50'.repeat(n)+'\u2606'.repeat(3-n);}
+
+function initOrder(){
+  const O=D.order;if(!O)return;
+  const pool=$('#pool'),line=$('#line'),msg=$('#omsg'),stat=$('#ostat'),end=$('#oend');
+  let next=0,miss=0;
+  function status(){stat.textContent=next<O.steps.length?'Tap step '+(O.start+next)+'. Done: '+next+' of '+O.steps.length:'';}
+  function draw(){
+    pool.innerHTML='';line.innerHTML='';end.innerHTML='';msg.className='msg';msg.innerHTML='';next=0;miss=0;
+    shuffle(O.steps.map((s,i)=>i)).forEach(i=>{
+      const b=el('button','tile',O.steps[i].t);b.type='button';b.onclick=()=>pick(i,b);pool.appendChild(b);
+    });
+    status();
+  }
+  function pick(i,b){
+    if(i===next){
+      b.remove();
+      line.appendChild(el('li','','<span class="num">'+(O.start+next)+'</span><span>'+O.steps[i].t+'</span>'));
+      msg.className='msg good';msg.innerHTML='<b>Correct!</b> '+O.steps[i].why;
+      next++;
+      if(next===O.steps.length){
+        const s=miss===0?3:(miss<=2?2:1);
+        end.innerHTML='<div class="end"><div class="stars">'+stars(s)+'</div><p><b>All steps in order!</b> Wrong taps: '+miss+'</p></div>';
+        const r=el('button','btn ghost','Play again');r.type='button';r.onclick=draw;end.firstChild.appendChild(r);
+      }
+    }else{
+      miss++;
+      b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');
+      msg.className='msg bad';
+      msg.innerHTML='<b>Not yet.</b> "'+O.steps[i].t+'" comes later.<br><b>Clue for step '+(O.start+next)+':</b> '+O.steps[next].why;
+    }
+    status();
+  }
+  draw();
+}
+
+function initQuiz(){
+  const box=$('#qbox');let list,idx,score,wrong;
+  function start(qs){list=shuffle(qs);idx=0;score=0;wrong=[];show();}
+  function show(){
+    const q=list[idx];box.innerHTML='';
+    box.appendChild(el('div','qprog','Question '+(idx+1)+' of '+list.length+'<span class="bar"><i style="width:'+(idx/list.length*100)+'%"></i></span>'));
+    box.appendChild(el('p','qtext',q.q));
+    const opts=el('div','opts'),fb=el('div','msg');fb.setAttribute('aria-live','polite');
+    let okBtn=null;
+    shuffle(q.opts.map((t,i)=>({t:t,ok:i===0}))).forEach(o=>{
+      const b=el('button','opt',o.t);b.type='button';if(o.ok)okBtn=b;
+      b.onclick=()=>{
+        opts.querySelectorAll('button').forEach(x=>{x.disabled=true;});
+        okBtn.classList.add('right');
+        if(o.ok){score++;fb.className='msg good';fb.innerHTML='<b>Correct!</b> '+q.ex;}
+        else{wrong.push(q);b.classList.add('wrong');fb.className='msg bad';fb.innerHTML='<b>Not quite.</b> Right answer: <b>'+q.opts[0]+'</b><br><b>Why:</b> '+q.ex;}
+        const n=el('button','btn',idx+1<list.length?'Next question':'See my score');n.type='button';
+        n.onclick=()=>{idx++;if(idx<list.length)show();else finish();};
+        box.appendChild(n);n.focus();
+      };
+      opts.appendChild(b);
+    });
+    box.appendChild(opts);box.appendChild(fb);
+  }
+  function finish(){
+    const pct=score/list.length,s=pct>=0.9?3:(pct>=0.6?2:1);
+    const line=s===3?'Superb! You know this page.':(s===2?'Good work. Read the cards once more and try again.':'Keep going. Read the cards on top and try again.');
+    box.innerHTML='';
+    const e=el('div','end','<div class="stars">'+stars(s)+'</div><p class="qtext">You got '+score+' out of '+list.length+'</p><p>'+line+'</p>');
+    if(wrong.length){const w=el('button','btn','Practise my '+wrong.length+' wrong one'+(wrong.length>1?'s':''));w.type='button';const ws=wrong.slice();w.onclick=()=>start(ws);e.appendChild(w);}
+    const r=el('button','btn ghost','Play full quiz again');r.type='button';r.onclick=()=>start(D.quiz);e.appendChild(r);
+    if(D.next){const a=el('a','btn alt','Next page');a.href=D.next;e.appendChild(a);}
+    box.appendChild(e);
+  }
+  start(D.quiz);
+}
+initOrder();initQuiz();
+</script></body></html>
